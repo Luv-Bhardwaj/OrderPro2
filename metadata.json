@@ -1,0 +1,6 @@
+{
+  "name": "Order Management System",
+  "description": "A mini order management system with product CRUD, stock tracking, customer orders, and analytical dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
